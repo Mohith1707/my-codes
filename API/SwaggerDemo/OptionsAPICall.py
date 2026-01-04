@@ -1,0 +1,1 @@
+# It will let us know which http request methods are allowed for that API

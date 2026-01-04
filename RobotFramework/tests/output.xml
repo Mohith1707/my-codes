@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1.1 (Python 3.12.4 on win32)" generated="2025-03-13T13:06:48.731527" rpa="false" schemaversion="5">
+<suite id="s1" name="testdemoA" source="C:\Users\hp\PycharmProjects\RobotFramework\tests\testdemoA.robot">
+<test id="s1-t1" name="Validate Unsuccessful Login" line="10">
+<kw name="open the browser with the Mortgage Payment URL">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:49.319481" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-03-13T13:06:49.319481" elapsed="5.846839"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:55.167317" level="INFO">Opening url 'https://rahulshettyacademy.com/loginpagePractise/'</msg>
+<arg>https://rahulshettyacademy.com/loginpagePractise/</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-03-13T13:06:55.166320" elapsed="1.156833"/>
+</kw>
+<status status="PASS" start="2025-03-13T13:06:49.318483" elapsed="7.004670"/>
+</kw>
+<kw name="Fill the login form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:56.326146" level="INFO">Typing text 'mohithsarabu' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>mohithsarabu</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-13T13:06:56.325148" elapsed="0.175531"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:56.501678" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2025-03-13T13:06:56.549548" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>123456789</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-13T13:06:56.500679" elapsed="0.114691"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:56.616368" level="INFO">Clicking button 'id:signInBtn'.</msg>
+<arg>id:signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-03-13T13:06:56.615370" elapsed="0.099733"/>
+</kw>
+<status status="PASS" start="2025-03-13T13:06:56.324152" elapsed="0.390951"/>
+</kw>
+<kw name="Wait until it checks and displays error message">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Error_Message_Login}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-03-13T13:06:56.716101" elapsed="2.024082"/>
+</kw>
+<status status="PASS" start="2025-03-13T13:06:56.715103" elapsed="2.025080"/>
+</kw>
+<kw name="Verify error message is correct">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-03-13T13:06:58.742177" level="INFO">Verifying element 'css:.alert-danger' contains exact text 'Incorrect username/password.'.</msg>
+<arg>${Error_Message_Login}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-03-13T13:06:58.741183" elapsed="0.033266"/>
+</kw>
+<status status="PASS" start="2025-03-13T13:06:58.741183" elapsed="0.033266"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-03-13T13:06:58.774449" elapsed="2.145151"/>
+</kw>
+<status status="PASS" start="2025-03-13T13:06:49.316455" elapsed="11.603145"/>
+</test>
+<doc>To validate the login form</doc>
+<status status="PASS" start="2025-03-13T13:06:48.734519" elapsed="12.187092"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="testdemoA">testdemoA</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

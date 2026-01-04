@@ -1,0 +1,13 @@
+2024-11-04 18:57:36,547 : INFO : pytests.BaseClass: Mohith
+2024-11-04 18:57:36,547 : INFO : pytests.BaseClass: Mohith
+2024-11-04 18:57:36,548 : INFO : pytests.BaseClass: Nani
+2024-11-04 18:57:36,548 : INFO : pytests.BaseClass: Nani
+2024-11-04 19:03:09,136 : INFO : test_editProfile: Mohith
+2024-11-04 19:03:09,136 : INFO : test_editProfile: Nani
+2024-11-04 19:08:35,896 : INFO : test_editProfile: Mohith
+2024-11-04 19:08:35,896 : INFO : test_editProfile: Nani
+2024-11-04 19:08:35,910 : DEBUG : pytests.test_logging: A debug statement will be executed
+2024-11-04 19:08:35,910 : INFO : pytests.test_logging: information log
+2024-11-04 19:08:35,911 : WARNING : pytests.test_logging: It is a warning log
+2024-11-04 19:08:35,911 : ERROR : pytests.test_logging: it is an error log
+2024-11-04 19:08:35,912 : CRITICAL : pytests.test_logging: log which blocks the scenario

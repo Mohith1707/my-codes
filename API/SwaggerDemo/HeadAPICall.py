@@ -1,0 +1,1 @@
+# Similar to GET but it will only retrive Head not the response body
